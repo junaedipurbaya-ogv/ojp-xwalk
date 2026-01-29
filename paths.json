@@ -1,8 +1,8 @@
 {
   "mappings": [
     "/content/ojp-xwalk/:/",
-    "/content/ojp-xwalk//configuration:/.helix/config.json",
-    "/content/ojp-xwalk//metadata:/metadata.json"
+    "/content/ojp-xwalk/configuration:/.helix/config.json",
+    "/content/ojp-xwalk/metadata:/metadata.json"
   ],
   "includes": [
     "/content/ojp-xwalk//"
